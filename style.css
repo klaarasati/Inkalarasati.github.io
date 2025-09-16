@@ -872,7 +872,7 @@ footer {
 }
 
 .menu-toggle {
-    display: none; /* Sembunyikan secara default di layar besar */
+    display: none; 
     flex-direction: column;
     cursor: pointer;
     padding: 10px;
@@ -883,7 +883,7 @@ footer {
     width: 25px;
     height: 3px;
     margin: 5px auto;
-    background-color: rgb(240, 150, 165); /* Sesuaikan warna dengan tema kamu */
+    background-color: rgb(240, 150, 165); 
     border-radius: 10px;
     transition: all 0.3s ease-in-out;
 }
